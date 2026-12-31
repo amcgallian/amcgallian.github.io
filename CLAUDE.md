@@ -59,6 +59,17 @@ This site pre-existed and was mostly AI-generated without a fact-check pass. Fou
   either project. Don't add a link back unless a real public repo exists.
 - Wired up the real headshot and CV in `about.html` (both files already existed in `assets/`, unused).
 
+## Update 2026-12-30
+
+- The "Download CV" button came off `about.html` because `assets/McGallian_Andrew_CV.pdf` conflicts
+  with the current resume. Don't relink it until that PDF is rebuilt. Confirmed dates: Mansueto
+  Jun 2024 – Jan 2025, Türkiye Jun – Oct 2026, Pinnacle Oct 2026 – present (these replace the
+  Mansueto dates given below).
+- AOD Figure 3 is mostly blank over the Southeast (pixels missing any month are dropped). Don't claim
+  Southeast reductions from that map; the city-level comparison is the evidence.
+- `assets/aod-writeup.pdf` is now printed from `projects/aod/writeup/index.html`. Change both together.
+- The wildfire page follows the poster (`assets/irsa-poster.pdf`): no LIDAR, seven weighted layers.
+
 ## Known open items — do these before or shortly after publishing
 
 1. **`assets/cv.pdf` is stale.** It predates corrections made to Andrew's resume on 2026-09-01
